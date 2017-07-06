@@ -21,4 +21,4 @@ The code:
     }
 
 After pasting the expression into game you will have to solve a problem to get the "SignalName" for the chip.
-Once you think you have completed the challenge there will be a stand with an expression and a button, Press the button to test if you have the correct answer for the signal. Good Luck 😄 
+Once you think you have completed the challenge there will be a stand with an expression and a button, Press the button to test if you have the correct answer for the signal. The first person to tell me what the answer is will get the prize. Good Luck 😄 
