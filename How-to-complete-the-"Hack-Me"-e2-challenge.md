@@ -9,7 +9,7 @@ The code:
     @persist SignalName
     interval(100)
     if(first()){
-        SignalName = "Your guess"
+        SignalName = "Your guess" #Change this string to what you think the answer is. Change it to Problem to get the problem
 
        #Do not edit below this line
         dsJoinGroup(SignalName)
