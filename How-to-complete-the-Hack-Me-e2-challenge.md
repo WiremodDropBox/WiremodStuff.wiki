@@ -6,7 +6,7 @@ To begin the "Hack Me" challenge you will need 3 things
 The code:
 
     @name Hack Me Challenge
-    @persist SignalName
+    @persist SignalName:string
     interval(100)
     if(first()){
         SignalName = "Your guess" #Change this string to what you think the answer is. Change it to Problem to get the problem
